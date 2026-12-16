@@ -1,0 +1,8 @@
+id: test-suite-1794182999804
+name: drag_and_drop
+description: ''
+tags:
+- '@dnd_1'
+environments: {}
+featureFiles:
+- features/drag_and_drop.feature

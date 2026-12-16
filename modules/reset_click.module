@@ -1,0 +1,11 @@
+id: 533b9b99-6bac-464d-af22-1a45e42091ab
+name: reset_click
+description: to reset https://demoqa.com/buttons
+isGlobal: false
+testSuiteId: test-suite-1794224359403
+parameters: []
+content: |-
+  And click "Links"
+  And click "Buttons"
+createdAt: '2026-11-06T11:00:07.314205Z'
+updatedAt: '2026-11-09T11:41:32.909624Z'

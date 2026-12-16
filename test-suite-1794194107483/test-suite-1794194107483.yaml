@@ -1,0 +1,11 @@
+id: test-suite-1794194107483
+name: test_run
+description: ''
+tags:
+- '@register'
+- '@logout'
+- '@login'
+- '@open_new_account'
+environments: {}
+featureFiles:
+- features/test_run.feature

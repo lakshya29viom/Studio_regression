@@ -1,0 +1,11 @@
+id: test-suite-1794215447875
+name: '1'
+description: While using the Enter command on the form in the screenshot, the tool
+  finds the Full Name field at the first index but reports “Element with visible text
+  [Full Name] has only 1 matching targets, but index 2 was requested.”
+tags:
+- '@start_1'
+- '@1'
+environments: {}
+featureFiles:
+- features/1.feature

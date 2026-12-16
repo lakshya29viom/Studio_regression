@@ -1,0 +1,9 @@
+id: test-suite-1794129801919
+name: read
+description: ''
+tags:
+- '@read_1'
+- '@read_2'
+environments: {}
+featureFiles:
+- features/read.feature

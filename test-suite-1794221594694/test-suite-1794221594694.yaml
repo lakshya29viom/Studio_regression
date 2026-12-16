@@ -1,0 +1,12 @@
+id: test-suite-1794221594694
+name: '4'
+description: ''
+tags:
+- '@start_4-1'
+- '@4-1'
+- '@start_4-2'
+- '@4-2'
+environments: {}
+featureFiles:
+- features/4-1.feature
+- features/4-2.feature

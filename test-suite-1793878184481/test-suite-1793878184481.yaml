@@ -1,0 +1,8 @@
+id: test-suite-1793878184481
+name: practice_1
+description: ''
+tags:
+- '@login'
+environments: {}
+featureFiles:
+- features/Emirates_login.feature

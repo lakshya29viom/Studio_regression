@@ -1,0 +1,9 @@
+id: e83b9f82-aca2-4fed-9465-4b5b6ea81756
+name: go_home
+description: ''
+isGlobal: false
+testSuiteId: test-suite-1794224359403
+parameters: []
+content: And switch to main tab
+createdAt: '2026-11-09T13:03:36.930532Z'
+updatedAt: '2026-11-09T13:14:22.977627Z'

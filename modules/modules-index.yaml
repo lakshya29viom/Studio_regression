@@ -1,0 +1,34 @@
+modules:
+- id: efe9c1d2-9919-4237-9c5e-dbcfc7c6e7b3
+  name: reset_right_click
+  isGlobal: false
+  testSuiteId: test-suite-1793966146470
+- id: 13a27025-c118-4be2-bb9b-2d988297db46
+  name: reset_double_click
+  isGlobal: false
+  testSuiteId: test-suite-1793962693719
+- id: 533b9b99-6bac-464d-af22-1a45e42091ab
+  name: reset_click
+  isGlobal: false
+  testSuiteId: test-suite-1794224359403
+- id: d165f09d-2dfc-4a63-b929-d67d1d333477
+  name: right_click
+  isGlobal: false
+  testSuiteId: test-suite-1793966146470
+- id: e83b9f82-aca2-4fed-9465-4b5b6ea81756
+  name: go_home
+  isGlobal: false
+  testSuiteId: test-suite-1794224359403
+- id: 6f31e3c1-02b1-4c68-8e41-31f00f4d85a8
+  name: click
+  isGlobal: false
+  testSuiteId: test-suite-1794224359403
+- id: 3eaa3aed-89f7-44cd-9b41-15a867c4239b
+  name: double_click
+  isGlobal: false
+  testSuiteId: test-suite-1793962693719
+- id: c26a7e6e-7c90-4093-bc7e-526af6dea854
+  name: practice_3
+  isGlobal: false
+  testSuiteId: test-suite-1793952922149
+lastUpdated: '2026-11-09T13:14:22.996688Z'

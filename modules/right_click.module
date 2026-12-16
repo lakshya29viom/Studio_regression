@@ -1,0 +1,13 @@
+id: d165f09d-2dfc-4a63-b929-d67d1d333477
+name: right_click
+description: to reach https://demoqa.com/buttons
+isGlobal: false
+testSuiteId: test-suite-1793966146470
+parameters: []
+content: |-
+  And scroll down until screen contains "Book Store Application"
+  And click "Book Store Application"
+  And click "Elements"
+  And click "Buttons"
+createdAt: '2026-11-06T11:56:26.433124Z'
+updatedAt: '2026-11-06T11:56:26.433124Z'

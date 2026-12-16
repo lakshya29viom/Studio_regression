@@ -1,0 +1,43 @@
+testDataSets:
+- id: 28d625f4-9faf-463e-8707-bdd1cc7f95f6
+  name: details
+  description: null
+  files:
+  - id: 549872b0-470e-4cb2-96f6-f5a310d10c4c
+    fileName: Untitled spreadsheet - Sheet1.csv
+    filePath: test-data/549872b0-470e-4cb2-96f6-f5a310d10c4c.csv
+    fileFormat: csv
+    rowCount: 1
+  columns:
+  - FullName
+  - Email
+  - CurrentAddress
+  - PermanentAddress
+  rowCount: 1
+  createdAt: '2026-11-06T22:43:38.867621Z'
+  updatedAt: '2026-11-06T22:43:38.867621Z'
+- id: 52add6b2-e0d5-4543-b370-b58fa99dedd0
+  name: test_run
+  description: null
+  files:
+  - id: 03789d84-91cc-47fe-b3da-bdc25d5f9f02
+    fileName: test_run.csv
+    filePath: test-data/03789d84-91cc-47fe-b3da-bdc25d5f9f02.csv
+    fileFormat: csv
+    rowCount: 1
+  columns:
+  - First Name
+  - Last Name
+  - Address
+  - City
+  - State
+  - Zip Code
+  - 'Phone #'
+  - SSN
+  - Username
+  - Password
+  - Confirm
+  rowCount: 1
+  createdAt: '2026-11-09T03:15:37.473246Z'
+  updatedAt: '2026-11-09T03:53:47.610593Z'
+lastUpdated: '2026-11-09T03:53:47.614149Z'

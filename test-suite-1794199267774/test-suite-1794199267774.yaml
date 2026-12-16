@@ -1,0 +1,10 @@
+id: test-suite-1794199267774
+name: '3'
+description: |-
+  using the command - select index 2 from list "Please select an option" with exact phrase,
+  throws error - No list/combobox control found for control text 'Please select an option'.
+tags:
+- '@3'
+environments: {}
+featureFiles:
+- features/3.feature

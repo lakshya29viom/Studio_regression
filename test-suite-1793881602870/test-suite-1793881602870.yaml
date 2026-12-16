@@ -1,0 +1,8 @@
+id: test-suite-1793881602870
+name: practice_2
+description: ''
+tags:
+- '@login'
+environments: {}
+featureFiles:
+- features/demoqa.feature

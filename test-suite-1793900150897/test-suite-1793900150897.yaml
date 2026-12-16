@@ -1,0 +1,13 @@
+id: test-suite-1793900150897
+name: click
+description: ''
+tags:
+- '@click_start'
+- '@click_1'
+- '@click_2'
+- '@click_3'
+- '@click_4'
+- '@click_5'
+environments: {}
+featureFiles:
+- features/click.feature

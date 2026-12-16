@@ -1,0 +1,11 @@
+id: test-suite-1794216152925
+name: '2'
+description: |-
+  While using the command - check that "aaaa" appears 2 times on screen,
+  report shows the following error - Text 'aaaa' appears 0 times, but expected 2 times. expected [false] but found [true].
+tags:
+- '@start_2'
+- '@2'
+environments: {}
+featureFiles:
+- features/2.feature
